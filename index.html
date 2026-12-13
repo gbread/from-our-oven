@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From Our Oven · Cakes & Pastries for Friends and Family</title>
+  <meta name="description" content="Home-baked Filipino breads, pastries and custom cakes, made for friends and family.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a href="#" class="brand">From Our Oven</a>
+      <div class="nav-links">
+        <a href="#bakes">Breads & Pastries</a>
+        <a href="#builder">Cake Builder</a>
+        <a href="#how">How it works</a>
+      </div>
+    </nav>
+    <div class="hero-inner">
+      <p class="eyebrow">Home baking · for friends & family only</p>
+      <h1>Made with love,<br>shared with the people we love.</h1>
+      <p class="lede">This isn't a shop. It's a little home kitchen that bakes Filipino favourites and birthday cakes for the people close to us. Pick what you'd like, and we'll bake it when we can.</p>
+      <div class="hero-actions">
+        <a href="#builder" class="btn btn-primary">Design a cake</a>
+        <a href="#bakes" class="btn btn-ghost">See the breads</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="bakes" class="section">
+      <div class="section-head">
+        <h2>Breads & Pastries</h2>
+        <p>No price list here. Each card shows roughly what the <strong>ingredients usually cost</strong> for one batch, so you know what goes into it. Chip in whatever feels fair.</p>
+      </div>
+      <div class="grid" id="pastry-grid"></div>
+    </section>
+
+    <section id="builder" class="section builder-section">
+      <div class="section-head">
+        <h2>Custom Cake Builder</h2>
+        <p>Choose the shape, sponge, filling and cream, then tell us what they love. The picture updates as you go.</p>
+      </div>
+
+      <div class="builder">
+        <form id="cake-form" class="builder-form" autocomplete="off">
+          <fieldset>
+            <legend>1 · Shape</legend>
+            <div class="chips" data-group="shape"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>2 · Size</legend>
+            <div class="chips" data-group="size"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>3 · Sponge</legend>
+            <div class="chips" data-group="sponge"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>4 · Filling inside</legend>
+            <p class="hint">Pick up to two.</p>
+            <div class="chips" data-group="filling" data-multi="2"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>5 · Cream</legend>
+            <div class="chips" data-group="cream"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>6 · Who is it for?</legend>
+            <label class="field">
+              <span>Name on the cake</span>
+              <input type="text" id="cake-name" maxlength="16" placeholder="e.g. Sofia">
+            </label>
+            <label class="field">
+              <span>Age (optional)</span>
+              <input type="number" id="cake-age" min="1" max="120" placeholder="e.g. 7">
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>7 · What do they love?</legend>
+            <p class="hint">Pick up to three hobbies, or type your own (e.g. "horses", "guitar", "minecraft").</p>
+            <div class="chips" data-group="hobby" data-multi="3"></div>
+            <div class="custom-hobby">
+              <input type="text" id="hobby-input" placeholder="Type a hobby and press Add">
+              <button type="button" class="btn btn-small" id="hobby-add">Add</button>
+            </div>
+          </fieldset>
+        </form>
+
+        <aside class="preview">
+          <div class="preview-card">
+            <div id="cake-art" class="cake-art" aria-label="Generated picture of your cake"></div>
+            <div class="summary" id="summary"></div>
+            <div class="preview-actions">
+              <button type="button" class="btn btn-primary" id="copy-btn">Copy my cake request</button>
+              <button type="button" class="btn btn-ghost" id="download-btn">Save picture</button>
+            </div>
+            <p class="toast" id="toast" role="status"></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="how" class="section how">
+      <div class="section-head">
+        <h2>How it works</h2>
+      </div>
+      <ol class="steps">
+        <li><strong>Pick or design.</strong> Choose breads from the list, or build a cake above.</li>
+        <li><strong>Send it to us.</strong> Copy your cake request and send it by message. Give us about a week for cakes.</li>
+        <li><strong>We bake.</strong> Everything is made at home in small batches, so things can change a little with what's in season.</li>
+        <li><strong>Share it.</strong> Pick it up, enjoy, and send us a photo of the party!</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>From Our Oven · a home kitchen for friends & family. Not a business, no online orders, just baking.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
